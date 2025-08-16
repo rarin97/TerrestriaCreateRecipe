@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "terrestriacreaterecipe",
+	"version": "${version}",
+	"name": "TerrestriaCreateRecipe",
+	"description": "adds mechanical saw recipes for TerrestriaCreateRecipe logs!!",
+	"authors": [
+		"Rarin!"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.rarin.terrestriacreaterecipe.TerrestriaCreateRecipe"
+		],
+		"client": [
+			"net.rarin.terrestriacreaterecipe.TerrestriaCreateRecipeClient"
+		],
+		"fabric-datagen": [
+			"net.rarin.terrestriacreaterecipe.TerrestriaCreateRecipeDataGenerator"
+		]
+	},
+	"mixins": [
+		"terrestriacreaterecipe.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
